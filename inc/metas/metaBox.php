@@ -85,6 +85,9 @@ class metaBox
                 case 'gallery':
                     $this->meta_element_object[] = new \dMetas\metas\gallery\gallery($meta);
                     break;
+                case 'term':
+                    $this->meta_element_object[] = new \dMetas\metas\term\term($meta);
+                    break;
             }
         }
     }

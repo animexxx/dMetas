@@ -43,9 +43,6 @@ abstract class metaAbstract
     {
         if ($this->get() !== $this->meta_value) {
             $check = update_post_meta($this->post_id, $this->meta_key, $this->meta_value);
-            if (!$check) {
-                throw new \Exception("Can't update meta value");
-            }
         }
     }
 

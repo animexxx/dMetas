@@ -31,6 +31,7 @@ require_once 'inc/metas/textarea/textarea.php';
 require_once 'inc/metas/editor/editor.php';
 require_once 'inc/metas/image/image.php';
 require_once 'inc/metas/gallery/gallery.php';
+require_once 'inc/metas/term/term.php';
 
 require_once 'inc/dMetas.php';
 require_once 'inc/dMetas_assets.php';
